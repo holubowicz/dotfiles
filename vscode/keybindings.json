@@ -1,0 +1,27 @@
+[
+  // prevent cmd+w from closing the whole window
+  // (cmd+w still closes tabs)
+  {
+    "key": "cmd+w",
+    "command": "-workbench.action.closeWindow",
+  },
+
+  // "ż" doesn't work out of the box (alt+z on a Polish keyboard),
+  // so unbind toggle word wrap which steals that shortcut
+  {
+    "key": "alt+z",
+    "command": "-editor.action.toggleWordWrap",
+  },
+
+  // make tab indent and shift+tab outdent
+  {
+    "key": "tab",
+    "command": "editor.action.indentLines",
+    "when": "editorTextFocus && !editorTabMovesFocus && !inlineSuggestionVisible",
+  },
+  {
+    "key": "shift+tab",
+    "command": "editor.action.outdentLines",
+    "when": "editorTextFocus && !editorTabMovesFocus",
+  },
+]

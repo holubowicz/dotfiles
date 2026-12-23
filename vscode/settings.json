@@ -1,0 +1,102 @@
+{
+  // --- APPEARANCE --
+  // Theme
+  "workbench.colorTheme": "Flexoki Dark",
+  "workbench.iconTheme": "chalice-icon-theme",
+  // Font
+  "editor.fontFamily": "JetBrainsMono Nerd Font, Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontSize": 14,
+  "editor.fontLigatures": true,
+  // Topbar
+  "window.title": "${dirty} ${activeEditorMedium}",
+  "window.commandCenter": false,
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+  "workbench.layoutControl.enabled": false,
+  // Sidebar
+  "workbench.sideBar.location": "right",
+  "workbench.activityBar.location": "top",
+  "workbench.tree.indent": 20,
+  // Other
+  "workbench.startupEditor": "none",
+  "editor.minimap.enabled": false,
+  "update.showReleaseNotes": false,
+
+  // --- EDITOR ---
+  "editor.wordWrap": "on",
+  "editor.stickyScroll.enabled": false,
+  "editor.inlayHints.enabled": "offUnlessPressed",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "terminal.integrated.stickyScroll.enabled": false,
+  "terminal.integrated.suggest.enabled": false,
+  "extensions.ignoreRecommendations": true,
+
+  // --- GIT ---
+  "git.confirmSync": false,
+  "git.openRepositoryInParentFolders": "never",
+
+  // --- COPILOT ---
+  "editor.quickSuggestions": "on",
+
+  // --- EXTENSIONS ---
+  // Code Spell Checker
+  "cSpell.language": "en,pl,es",
+  "cSpell.enabledFileTypes": {
+    "*": true,
+  },
+  // Vim
+  "vim.insertModeKeyBindings": [
+    {
+      "before": ["j", "k"],
+      "after": ["<Esc>"],
+    },
+  ],
+  "vim.smartRelativeLine": true,
+  "vim.useSystemClipboard": true,
+  // Todo Tree
+  "todo-tree.highlights.useColourScheme": true,
+  "todo-tree.ripgrep.ripgrep": "/opt/homebrew/bin/rg",
+  // Mypy
+  "mypy.runUsingActiveInterpreter": true,
+
+  // --- LANGUAGES ---
+  // JSON
+  "json.schemaDownload.trustedDomains": {
+    "*": true,
+  },
+  // TailwindCSS
+  "files.associations": {
+    "*.css": "tailwindcss",
+  },
+  // TypeScript & JavaScript
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  // Python
+  "python.terminal.activateEnvironment": false,
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+  },
+  // Go
+  "go.toolsManagement.autoUpdate": true,
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+  },
+  // Elixir
+  "emmet.includeLanguages": {
+    "elixir": "html",
+    "phoenix-heex": "html",
+  },
+  "[elixir]": {
+    "editor.defaultFormatter": "JakeBecker.elixir-ls",
+  },
+  "[phoenix-heex]": {
+    "editor.defaultFormatter": "JakeBecker.elixir-ls",
+  },
+  // Rust
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+  },
+  // Typst
+  "[typst]": {
+    "editor.defaultFormatter": "myriad-dreamin.tinymist",
+  },
+}

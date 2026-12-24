@@ -15,10 +15,8 @@
     enable = true;
   };
 
-  # macOS launchd schedule for nix.gc (if nix.gc.automatic = true in modules/common/nix.nix)
-  # nix.gc.interval = {
-  #   Weekday = 0; # Sunday
-  #   Hour = 2;
-  #   Minute = 0;
-  # };
+  nix.gc.interval = {
+    Hour = 12;
+    Minute = 0;
+  };
 }

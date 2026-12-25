@@ -37,7 +37,7 @@
       zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 
       command -v starship >/dev/null && eval "$(starship init zsh)"
-      command -v zoxide >/dev/null && eval "$(zoxide init zsh)"
+      command -v zoxide >/dev/null && eval "$(zoxide init --cmd cd zsh)"
 
       alias ls="eza --icons=auto"
       alias ll="eza -la --icons=auto --git"

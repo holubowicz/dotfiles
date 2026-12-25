@@ -40,7 +40,7 @@
 
   // --- EXTENSIONS ---
   // Code Spell Checker
-  "cSpell.language": "en,pl,es",
+  "cSpell.language": "en,pl",
   "cSpell.enabledFileTypes": {
     "*": true,
   },
@@ -53,11 +53,8 @@
   ],
   "vim.smartRelativeLine": true,
   "vim.useSystemClipboard": true,
-  // Todo Tree
-  "todo-tree.highlights.useColourScheme": true,
-  "todo-tree.ripgrep.ripgrep": "/opt/homebrew/bin/rg",
-  // Mypy
-  "mypy.runUsingActiveInterpreter": true,
+  // Better Todo Tree
+  "better-todo-tree.highlights.useColourScheme": true,
 
   // --- LANGUAGES ---
   // JSON
@@ -75,11 +72,7 @@
   "[python]": {
     "editor.defaultFormatter": "charliermarsh.ruff",
   },
-  // Go
-  "go.toolsManagement.autoUpdate": true,
-  "[go]": {
-    "editor.defaultFormatter": "golang.go",
-  },
+  "mypy.runUsingActiveInterpreter": true,
   // Elixir
   "emmet.includeLanguages": {
     "elixir": "html",
@@ -90,10 +83,6 @@
   },
   "[phoenix-heex]": {
     "editor.defaultFormatter": "JakeBecker.elixir-ls",
-  },
-  // Rust
-  "[rust]": {
-    "editor.defaultFormatter": "rust-lang.rust-analyzer",
   },
   // Typst
   "[typst]": {

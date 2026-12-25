@@ -1,8 +1,4 @@
-{
-  pkgs,
-  lib,
-  ...
-}:
+{ pkgs, lib, ... }:
 {
   environment.systemPackages = lib.optionals pkgs.stdenv.hostPlatform.isLinux [
     pkgs.ghostty

@@ -1,8 +1,4 @@
-{
-  config,
-  pkgs,
-  ...
-}:
+{ config, pkgs, ... }:
 let
   homeDir = config.hjem.users.teus.directory;
   vscodeConfigDir = "${homeDir}/nix-config/vscode";

@@ -1,8 +1,4 @@
-{
-  pkgs,
-  lib,
-  ...
-}:
+{ pkgs, lib, ... }:
 {
   nixpkgs.hostPlatform = "aarch64-darwin";
 

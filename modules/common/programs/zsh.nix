@@ -42,7 +42,7 @@
       alias ls="eza --icons=auto"
       alias ll="eza -la --icons=auto --git"
       alias la="eza -a --icons=auto"
-      alias lt="eza --tree --level=2 --icons=auto"
+      alias lt="eza --tree --icons=auto"
       alias lg="lazygit"
 
       if [[ "$(uname)" == "Darwin" ]]; then

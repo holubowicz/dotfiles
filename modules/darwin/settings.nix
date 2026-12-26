@@ -8,9 +8,6 @@ in
       AppleInterfaceStyle = "Dark";
       AppleIconAppearanceTheme = "RegularDark";
 
-      AppleMetricUnits = 1;
-      AppleTemperatureUnit = "Celsius";
-
       NSAutomaticCapitalizationEnabled = false;
       NSAutomaticDashSubstitutionEnabled = false;
       NSAutomaticPeriodSubstitutionEnabled = false;
@@ -24,28 +21,6 @@ in
       PMPrintingExpandedStateForPrint = true;
 
       "com.apple.keyboard.fnState" = true;
-    };
-
-    CustomUserPreferences."com.apple.HIToolbox" = {
-      AppleCurrentKeyboardLayoutInputSourceID = "com.apple.keylayout.PolishPro";
-      AppleEnabledInputSources = [
-        {
-          InputSourceKind = "Keyboard Layout";
-          "KeyboardLayout ID" = 30788;
-          "KeyboardLayout Name" = "Polish Pro";
-        }
-        {
-          "Bundle ID" = "com.apple.CharacterPaletteIM";
-          InputSourceKind = "Non Keyboard Input Method";
-        }
-      ];
-      AppleSelectedInputSources = [
-        {
-          InputSourceKind = "Keyboard Layout";
-          "KeyboardLayout ID" = 30788;
-          "KeyboardLayout Name" = "Polish Pro";
-        }
-      ];
     };
 
     dock = {

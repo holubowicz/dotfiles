@@ -29,6 +29,11 @@ in
       magnification = true;
       largesize = 92;
       show-recents = false;
+      # disable all hot corners
+      wvous-tl-corner = 1;
+      wvous-tr-corner = 1;
+      wvous-bl-corner = 1;
+      wvous-br-corner = 1;
     };
 
     finder = {

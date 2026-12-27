@@ -1,6 +1,7 @@
 artlaman.chalice-icon-theme
 charliermarsh.ruff
 fanaticpythoner.better-todo-tree
+google.google-antigravity
 matangover.mypy
 mkhl.direnv
 ms-python.debugpy

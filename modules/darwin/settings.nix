@@ -77,6 +77,11 @@ in
     };
   };
 
+  security.pam.services.sudo_local = {
+    touchIdAuth = true;
+    reattach = true;
+  };
+
   # Disable default macOS screenshot shortcuts (Cmd+Shift+3/4 & Cmd+Ctrl+Shift+3/4)
   # so third-party screenshot tools can bind them.
   system.activationScripts.postActivation.text = ''

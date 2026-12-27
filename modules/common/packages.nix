@@ -12,7 +12,7 @@
       fzf
       jq
       lazygit
-      pgcli
+      # pgcli
       ripgrep
       rsync
       typst

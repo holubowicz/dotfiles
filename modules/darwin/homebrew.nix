@@ -1,10 +1,14 @@
 { config, pkgs, ... }:
 {
   # Point Homebrew at Nix's git so it doesn't bootstrap/reinstall its own `git`
-  # formula on every rebuild when Xcode Command Line Tools aren't installed.
+  # formula on every rebuild when Xcode Command Line Tools aren't installed,
+  # and opt out of Homebrew analytics.
   environment.etc."homebrew/brew.env".text = ''
     HOMEBREW_GIT_PATH=${pkgs.git}/bin/git
+    HOMEBREW_NO_ANALYTICS=1
   '';
+
+  environment.variables.HOMEBREW_NO_ANALYTICS = "1";
 
   nix-homebrew = {
     enable = true;

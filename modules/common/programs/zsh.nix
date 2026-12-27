@@ -46,7 +46,7 @@
       alias lg="lazygit"
 
       if [[ "$(uname)" == "Darwin" ]]; then
-        alias rebuild="darwin-rebuild switch --sudo --flake ~/nix-config#$(scutil --get LocalHostName 2>/dev/null || hostname -s)"
+        alias rebuild="sudo darwin-rebuild switch --flake ~/nix-config#$(scutil --get LocalHostName 2>/dev/null || hostname -s)"
       else
         alias rebuild="sudo nixos-rebuild switch --flake ~/nix-config#$(hostname -s)"
       fi

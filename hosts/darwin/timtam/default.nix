@@ -41,6 +41,7 @@ in
       "/Applications/T3 Code (Beta).app"
       "/Applications/Obsidian.app"
       "/System/Applications/Music.app"
+      "/Applications/UTM.app"
     ];
 
     NSGlobalDomain = {

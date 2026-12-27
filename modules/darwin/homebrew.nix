@@ -44,6 +44,7 @@
       "orbstack"
       "raycast"
       "t3-code"
+      "utm"
       "visual-studio-code"
       "vorssaint"
     ];

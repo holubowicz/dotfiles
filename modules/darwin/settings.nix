@@ -19,8 +19,6 @@ in
       NSNavPanelExpandedStateForSaveMode = true;
       NSNavPanelExpandedStateForSaveMode2 = true;
       PMPrintingExpandedStateForPrint = true;
-
-      "com.apple.keyboard.fnState" = true;
     };
 
     dock = {

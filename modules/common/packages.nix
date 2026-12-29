@@ -6,7 +6,6 @@
 {
   environment.systemPackages =
     (with pkgs; [
-      antigravity-cli
       cloc
       eza
       fzf
@@ -18,7 +17,6 @@
       typst
       typstyle
       vim
-      yt-dlp
       zoxide
     ])
     ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [

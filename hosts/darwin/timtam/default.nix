@@ -21,12 +21,17 @@ in
   homebrew = {
     casks = [
       "karabiner-elements"
+      "naps2"
+      "obsidian"
       "steam"
+      "t3-code"
     ];
   };
 
-  # Machine-specific Nix packages (in addition to modules/common/packages.nix)
-  # environment.systemPackages = with pkgs; [ ];
+  environment.systemPackages = with pkgs; [
+    antigravity-cli
+    yt-dlp
+  ];
 
   # Host-specific Hjem files or user packages
   # hjem.users.${user} = {

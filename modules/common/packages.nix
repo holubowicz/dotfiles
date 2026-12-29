@@ -14,6 +14,7 @@
       # pgcli
       ripgrep
       rsync
+      tig
       typst
       typstyle
       vim
